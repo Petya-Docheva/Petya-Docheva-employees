@@ -1,0 +1,6 @@
+bin/
+
+*.log
+*.class
+*.classpath
+*.project
